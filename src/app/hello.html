@@ -10,6 +10,17 @@
 <input type="submit" data-ng-click="$ctrl.sum(num1, num2)" value="SUM">
 <input type="submit" data-ng-click="$ctrl.sub(num1, num2)" value="SUB">
 
+<input type="submit" data-ng-click="$ctrl.alertMe()" value="Mostrar Nome">
+
 {{$ctrl.person.name}}
 {{$ctrl.person.lastname}}
 
+<ul>
+	<li data-ng-repeat="item in $ctrl.list">
+		<p>{{item.name}}</p>
+		<p data-ng-bind="item.lastname"></p>
+	</li>
+</ul>
+
+<app-directive name='Lucas' lastname='Paris'></app-directive>
+<!-- <div app-directive></div> -->

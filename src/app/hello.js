@@ -12,6 +12,21 @@ angular
       	lastname: `Paris`
       };
 
+
+      vm.list = [{
+        name: `Francieli`,
+        lastname: `Souza`
+      },
+      {
+        name: `Breno`,
+        lastname: `Antonuci`
+      },
+      {
+        name: `Bruno`,
+        lastname: `Heringer`
+      }
+      ];
+
       vm.alertMe = function() {
       	alert(vm.person.name +' '+ vm.person.lastname);
       };
