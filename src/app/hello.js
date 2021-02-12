@@ -8,22 +8,22 @@ angular
       vm.hello = 'Hello World!';
 
       vm.person = {
-      	name: `Lucas`,
+      	name: 'Lucas',
       	lastname: `Paris`
       };
 
 
       vm.list = [{
-        name: `Francieli`,
-        lastname: `Souza`
+        name: 'Francieli',
+        lastname: 'Souza'
       },
       {
-        name: `Breno`,
-        lastname: `Antonuci`
+        name: 'Breno',
+        lastname: 'Antonuci'
       },
       {
-        name: `Bruno`,
-        lastname: `Heringer`
+        name: 'Bruno',
+        lastname: 'Heringer'
       }
       ];
 
