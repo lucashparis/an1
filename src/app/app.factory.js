@@ -1,20 +1,32 @@
 angular
   .module('app')
-  .factory('MathFactory', function () {
-  	var factory = {};
+  .factory('ContactFactory', function(ContactService) {
+    var factory = {};
 
-  	factory.sub = sub;
-  	factory.sum = sum;
+    factory.add = add;
 
-  	function sub(num1, num2){
-  		return num1 - num2;	
-  	}
+    function add(contact) {
+      ContactService.push(contact);
 
-  	function sum(num1, num2){
-  		return num1 + num2;	
-  	}
+      console.log(ContactService.getList());
+    }
 
-  	return factory;
+    return factory;
+
+  	// var factory = {};
+
+  	// factory.sub = sub;
+  	// factory.sum = sum;
+
+  	// function sub(num1, num2){
+  	// 	return num1 - num2;	
+  	// }
+
+  	// function sum(num1, num2){
+  	// 	return num1 + num2;	
+  	// }
+
+  	// return factory;
 
 
   });
