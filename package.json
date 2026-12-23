@@ -1,4 +1,17 @@
 {
+  "description": "AngularJS 1.x contact list CRUD, a 2021 study project (deprecated)",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": "14.x"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "14.x",
+      "onFail": "error"
+    }
+  },
   "devDependencies": {
     "@types/angular": "^1.6.6",
     "@types/angular-mocks": "^1.5.9",
